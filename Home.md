@@ -1,2 +1,1 @@
 Welcome to the yet-another-internet-radio wiki!
-![Schematics](https://photos.google.com/share/AF1QipOKqqN7JSrtvZXIJSU0SaXRfUz0X2xAZ1P7xZa1iiBMBS_Xe1iPWkt3m7pZDmXyIQ/photo/AF1QipOLiNbEZ6soKczxqGhWtFH8yjnZ-WioXiGiacF_?key=anF1UHBFVW12MVN3NHBNWkVoMG9CelQyLTVKZXVB)
